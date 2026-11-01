@@ -51,20 +51,7 @@ Cleaning out some customized Convoy builds. All tested and working; condition/is
 
 ---
 
-## Custom S6 Green Osram — $17
-
-- Convoy S6
-- KT CSLNM1.13 green emitter
-- 5A buck 12-group driver
-- Mode Group 6: 100–20–1%, memory off
-- 18350 tube
-- Forward clicky
-
-**[View Image](https://imgur.com/DFK1upa)**
-
----
-
-## Custom M2 SFT40 6500K — $22 Each (2 Available)
+## Custom M2 SFT40 6500K — $22 Each 
 
 - Convoy M2
 - SFT40 6500K
@@ -79,22 +66,6 @@ Cleaning out some customized Convoy builds. All tested and working; condition/is
 
 ---
 
-## Custom S6 SFT40 6500K — $19
-
-- Convoy S6
-- SFT40 6500K
-- 8A buck 12-group driver
-- AR glass
-- Black lens O-ring
-- Mode Group 6: 100–20–1%, memory off
-- Rugged clip
-- Forward clicky
-- Tail spring bypass
-
-**[View Image](https://imgur.com/lyn5zuz)**
-
----
-
 ## Custom T5 519A 5000K — $18
 
 - Convoy T5
@@ -103,24 +74,6 @@ Cleaning out some customized Convoy builds. All tested and working; condition/is
 - 30 Degree TIR
 - Mode Group 5: 1-10-100%
 **[View Image](https://imgur.com/02eK85g)**
-
----
-
-## Custom S6 Triple 519A 4500K — $60
-
-- Stonewashed stainless steel Convoy S6
-- Triple 519A 4500K
-- 5A buck driver
-- MTN copper spacer
-- Carclo 10511 TIR
-- Mode Group 10: 1–10–35–100%, memory off
-- Stonewashed clip
-- Metal button (no LED)
-- Custom EVA case
-
-**[Reddit Build Post](https://www.reddit.com/r/flashlight/comments/1tbxuly/stonewashed_stainless_s6_toe_breaker_boathouse/)**
-
-**[View Image](https://imgur.com/bYI7W0B)**
 
 ---
 

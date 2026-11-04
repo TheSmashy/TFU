@@ -18,6 +18,7 @@ Some were too raw, some too dumb, some… maybe too good.
 - “Will work for non-perishable food.”  
 - “Lights just perfect for a midnight recce.”  
 - “TFU: We know what color the boathouse is.”
-- "TFU: I build quality lights, not smoke shows."  
+- "TFU: I build quality lights, not smoke shows."
+- "TFU — Illuminating Better Worlds."  
 
 ---

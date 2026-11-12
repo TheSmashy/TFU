@@ -37,7 +37,21 @@ Cleaning out some customized Convoy builds. All tested and working; condition/is
 
 ---
 
-## Custom S2+ 219F 5000K — $15 Each (2 Available)
+## Custom S2 Triple 519A 5000K — $40 (2 Available)  
+
+- Black Convoy S2
+- Triple Nichia 519A 5000K
+- 5A buck, 12-group driver
+- Mode Group 10: 1–10–35–100%
+- Mode memory off
+- Carclo 10508 TIR
+- Rugged clip
+
+**[View Gallery](https://imgur.com/a/s2-519a-triple-5000k-wf7GwhY)**  
+
+---
+
+## Custom S2+ 219F 5000K — $15 Each
 
 - Black Convoy S2+
 - 219F 5000K
@@ -48,32 +62,6 @@ Cleaning out some customized Convoy builds. All tested and working; condition/is
 - Black deep-carry clip
 
 **[View Image](https://imgur.com/RMLTD78)**
-
----
-
-## Custom M2 SFT40 6500K — $22 Each 
-
-- Convoy M2
-- SFT40 6500K
-- 8A buck 12-group driver
-- AR glass
-- Mode Group 6: 100–20–1%, memory off
-- Black deep-carry clip
-- Forward clicky
-- Tail spring bypass
-
-**[View Image](https://imgur.com/lXTUJFD)**
-
----
-
-## Custom T5 519A 5000K — $18
-
-- Convoy T5
-- 519A 5000K
-- 1.5A buck 12-group driver
-- 30 Degree TIR
-- Mode Group 5: 1-10-100%
-**[View Image](https://imgur.com/02eK85g)**
 
 ---
 

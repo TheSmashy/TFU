@@ -37,20 +37,6 @@ Cleaning out some customized Convoy builds. All tested and working; condition/is
 
 ---
 
-## Custom S2 Triple 519A 5000K — $40 (2 Available)  
-
-- Black Convoy S2
-- Triple Nichia 519A 5000K
-- 5A buck, 12-group driver
-- Mode Group 10: 1–10–35–100%
-- Mode memory off
-- Carclo 10508 TIR
-- Rugged clip
-
-**[View Gallery](https://imgur.com/a/s2-519a-triple-5000k-wf7GwhY)**  
-
----
-
 ## Custom S2+ 219F 5000K — $15 Each
 
 - Black Convoy S2+

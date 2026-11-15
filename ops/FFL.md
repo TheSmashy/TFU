@@ -81,8 +81,8 @@ Looks like Colonial Marines issued it.
 
 | Field             | Configuration             |
 | ----------------- | ------------------------- |
-| **Serial Number** | `__________`              |
-| **Status**        | **Inbound**               |
+| **Serial Number** | `SN25X41284`              |
+| **Status**        | **Owned**                 |
 | **Body**          | Timber Green              |
 | **Emitters**      | 4× FFL351A 5000K          |
 | **Cell**          | 21700                     |
@@ -92,38 +92,37 @@ Looks like Colonial Marines issued it.
 | **Charging**      | USB-C                     |
 | **Powerbank**     | Bi-directional USB-C      |
 | **Tail**          | Magnetic                  |
-| **Optics**        | 30° installed / 15° spare |
+| **Optics**        | 15° installed / 10° spare |
 
 **Why it exists:**
 General-purpose excellence.
 
 No exotic mission is required. Compact 21700 capacity, efficient regulated output, excellent 5000K high-CRI emitters, useful optic choices, and enough flexibility to be the light grabbed when the exact requirement isn't known beforehand.
 
-**Planned testing:**
-Compare stock 30° against 15°. The 15° may become permanent if it adds useful reach without sacrificing the X4's general-purpose character.
+**Testing:**
+The 15° bead became permanent. It adds useful reach without sacrificing the X4's general-purpose character.
+
+`SN25X41072` kept as spare head with 10° flat TIR for when max reach is required.  
 
 ---
 
-## Operation: Rosy, Brah
+### X1Q Core  
 
-These are not speculative alternatives.
-
-**These are the list. They just have to get in fucking line.**
-
-### X1Q Core — Rosy Brah
-
-| Field             | Planned Configuration                   |
+| Field             | Configuration                           |
 | ----------------- | --------------------------------------- |
-| **Serial Number** | `__________`                            |
-| **Status**        | **Wish List**                           |
+| **Serial Number** | `SNX1Q0888`                             |
+| **Status**        | **Owned**                               |
 | **Body**          | Black HAIII                             |
 | **Emitter**       | FFL707A 4000K Rosy                      |
 | **Cell**          | 21700                                   |
 | **Primary Role**  | Enthusiast throwy/general-purpose light |
 | **UI**            | Andúril 2                               |
+| **Tail**          | Magnetic                                |
 
 **Why it exists:**
 A compact 21700 enthusiast light centered around the large FFL707A 4000K Rosy emitter. More reach and authority than the Z1 without simply duplicating another X1S.
+
+Clear lens installed, FFL707A does not need frosted lens.  
 
 ---
 
@@ -152,13 +151,13 @@ Astral Aluminum preserves the family resemblance to the Z1.
 
 ### L50 Sol TIR — Rosy Brah
 
-| Field             | Planned Configuration             |
+| Field             | Configuration                     |
 | ----------------- | --------------------------------- |
-| **Serial Number** | `__________`                      |
-| **Status**        | **Wish List**                     |
+| **Serial Number** | `SNL503662`                       |
+| **Status**        | **Owned**                         |
 | **Body**          | Astral Aluminum                   |
 | **Emitter**       | FFL5009R 3500K Rosy               |
-| **Cell**          | 18650                             |
+| **Cell**          | 18650 - P30B                      |
 | **Primary Role**  | Enthusiast EDC / work angle light |
 | **UI**            | Andúril 2                         |
 | **Tail**          | Magnetic                          |
@@ -177,6 +176,31 @@ It also becomes an excellent outage light:
 
 ---
 
+### L50 Sol Reflector
+
+| Field             | Configuration                     |
+| ----------------- | --------------------------------- |
+| **Serial Number** | `SNL502768`                       |
+| **Status**        | **Owned**                         |
+| **Body**          | Matte Black                       |
+| **Emitter**       | FFL5009R 4000K                    |
+| **Cell**          | 18650 - 30Q                       |
+| **Primary Role**  | Enthusiast EDC / work angle light |
+| **UI**            | Andúril 2                         |
+| **Tail**          | Magnetic                          |
+| **Optic**         | Reflector                         |
+
+**Why it exists:**
+Because an 18650 Andúril angle light initially sounds stupid and unfortunately turns out to make considerable sense.
+
+Broad high-CRI task lighting, hands-free magnetic placement, continuous output selection, and enough battery capacity for prolonged work-light duty.
+
+The reflector version has a more defined hotspot with more throw and spill, seems to be better suited for outdoors.  
+
+**Operational note:**  
+Also looks like Colonial Marines issued it.  
+
+---
 ## Fleet Roles
 
 | Light              | Role                  | Character                         |
@@ -187,6 +211,8 @@ It also becomes an excellent outage light:
 | **X1Q Core**       | Enthusiast GP / throw | Rosy 707A compact 21700           |
 | **X1S Pharos RE**  | Rosy field / luxury   | **BIGGER Z1**                     |
 | **L50 Sol TIR**    | Angle / task / outage | Magnetic rosy work light          |
+| **L50 Sol RE**     | Angle / task / outage | Magnetic outdoor work light       |
+| **X4Q Comet**      | Enthusiast GP Quad    | Rosy compact 21700 quad           |
 
 ---
 

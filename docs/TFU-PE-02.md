@@ -30,7 +30,7 @@ This specific **TFU-PE 02** is a **one-of-one build**.
 - It will **not be reproduced**
 - Its beam and final tint are unique to this individual light
 - The emitters began as nominal **4500K Nichia 519A R9080s** and were thermally treated as part of this build
-- Final CCT is estimated at **~4200K**; this is a visual/nominal estimate, not a laboratory measurement
+- Final CCT is estimated at **~4300K**; this is a visual/nominal estimate, not a laboratory measurement
 
 What you have is the result of intentional setup, tuning, and real runtime validation — not a fresh-off-the-bench clone.
 

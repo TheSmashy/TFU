@@ -39,7 +39,7 @@ What you have is the result of intentional setup, tuning, and real runtime valid
 ## At a Glance
 
 - **Emitter:** Triple Nichia 519A (R9080)
-- **CCT:** ~4200K effective (nominal 4500K before thermal treatment)
+- **CCT:** ~4300K effective (nominal 4500K before thermal treatment)
 - **Tint:** Rosy-neutral / below-BBL character
 - **Driver:** 3V 5A buck, regulated
 - **Optic:** 10° flat TIR

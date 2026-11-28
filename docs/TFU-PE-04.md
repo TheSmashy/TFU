@@ -1,6 +1,6 @@
-# TFU-PE 04 — Brass Monkey
+# Welcome to Your TFU-PE 04
 
-**TFU Personal Edition | Serial No. 04**
+![TFU Logo](../TFU-LOGO.png)
 
 *No blue. High CRI. Good vibes.*
 

@@ -2,7 +2,8 @@
 
 ![TFU Logo](../TFU-LOGO.png)
 
-*No blue. High CRI. Good vibes.*
+**TFU – No blue. High CRI. Good vibes.**  
+**TFU-PE 04 – Premium Everyday Carry**
 
 ---
 
@@ -32,7 +33,7 @@ PE 04 is designated **Brass Monkey**.
 | Color Rendering | 90+ CRI |
 | Optic | Carclo 10511 frosted triple TIR |
 | Driver | Regulated 3V 5A buck |
-| Thermal Spacer | Aluminum |
+| Thermal Spacer | Copper |
 | Lens O-ring | Black |
 | Battery Tube | Solid brass, 18350 |
 | Switch | Brass metal reverse clicky |

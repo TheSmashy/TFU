@@ -50,20 +50,3 @@ Cleaning out some customized Convoy builds. All tested and working; condition/is
 **[View Image](https://imgur.com/RMLTD78)**
 
 ---
-
-## Custom S2+ Triple 519A 3000K — $60
-
-- Black Convoy S2+
-- Triple 519A 3000K
-- 5A buck driver
-- MTN copper spacer
-- Carclo 10511 TIR
-- Mode Group 10: 1–10–35–100%, memory off
-- ReyLight titanium black DLC clip
-- Brass button (no LED)
-- Brass 18350 tube
-- Custom EVA case
-
-**[Reddit Build Post](https://www.reddit.com/r/flashlight/comments/1sqoqew/nbd_brass_3000k_519a_triple/)**
-
-**[View Image](https://imgur.com/7Jnk277)**  

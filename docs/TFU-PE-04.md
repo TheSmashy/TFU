@@ -155,10 +155,10 @@ No unnecessary electronics. No elaborate user interface. Just a mechanical switc
 
 TFU lights are built to be used — not babied. If a defect or workmanship issue arises, the Boathouse will make it right.
 
-**Contact:** TFU-Lights@wmode.anonaddy.com
+**Contact:** support@tfulights.com
 
 **Reddit:** u/thesmashy
 
 Hand-assembled and tested in the United States.
 
-**TFU Brand Lights — Personal Edition**
+**TFU Brand Lights — Premium Edition**

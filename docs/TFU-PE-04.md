@@ -9,7 +9,7 @@
 
 ## Overview
 
-The TFU Personal Edition (PE) Series is centered around beam quality. Each light represents a configuration personally selected by the builder, with particular attention paid to emitter characteristics, optics, materials, ergonomics, and the overall experience of using the light.
+The TFU Premium Edition (PE) Series is centered around beam quality. Each light represents a configuration personally selected by the builder, with particular attention paid to emitter characteristics, optics, materials, ergonomics, and the overall experience of using the light.
 
 TFU-PE 04 pairs three warm-white Nichia 519A emitters with a Carclo optic, regulated power delivery, and solid brass hardware. The combination produces a remarkably comfortable beam with excellent color rendering in a compact, mechanically simple flashlight.
 

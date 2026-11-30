@@ -17,7 +17,7 @@ The PE 04 is a modern illumination tool with decidedly traditional taste.
 
 ## One of One
 
-Each TFU Personal Edition is individually assembled, tested, and serialized. Configurations may incorporate uncommon materials, components, or combinations not offered in the standard TFU product catalog.
+Each TFU Premium Edition is individually assembled, tested, and serialized. Configurations may incorporate uncommon materials, components, or combinations not offered in the standard TFU product catalog.
 
 PE 04 is designated **Brass Monkey**.
 
@@ -26,7 +26,7 @@ PE 04 is designated **Brass Monkey**.
 | Specification | Configuration |
 |---|---|
 | Model | TFU-PE 04 |
-| Series | Personal Edition |
+| Series | Premium Edition |
 | Host | Convoy S2+, black anodized aluminum |
 | Emitters | 3 × Nichia 519A R9080 |
 | Nominal CCT | 3000K |

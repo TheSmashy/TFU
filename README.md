@@ -136,7 +136,7 @@ Collected feedback and reviews:
 ## Contact
 
 For questions or custom orders:  
-📧 **[TFU-Lights@wmode.anonaddy.com](mailto:TFU-Lights@wmode.anonaddy.com)**  
+📧 **[sales@tfulights.com](mailto:sales@tfulights.com)**  
 🐙 Or open an Issue on this repo.
 
 > **TFU: Real gear. Real hands. Real-world ready.**   

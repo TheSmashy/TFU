@@ -66,6 +66,6 @@ Tuned for reliability, simplicity, and durability under recoil for weapon-mounte
 [TFU QC Checklist](QC-CheckList.md)
 
 Questions, suggestions, or want to collaborate?  
-Open an issue or [contact support](mailto:TFU-Lights@wmode.anonaddy.com).
+Open an issue or [contact support](mailto:support@tfulights.com).
 
 [Back to TFU Home](../README.md)

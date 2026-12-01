@@ -46,7 +46,7 @@ Good story helps.
 
 ---
 
-**Contact:** TFU-Lights@wmode.anonaddy.com  
+**Contact:** support@tfulights.com  
 **Reddit:** u/thesmashy  
 
-*Last Updated: 2026-04-22*
+*Last Updated: 2026-12-01*

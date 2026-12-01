@@ -1,6 +1,6 @@
 # Fireflies Lights X1S Pharos TIR: Correct Design
 
-**FFL5009D 5000K NW**
+**FFL5009R 5000K NW**
 
 [Fireflies X1S Pharos TIR at Fireflies Outdoor](https://www.firefly-outdoor.com/products/fireflylite-x1s-pharos)  
 
@@ -116,15 +116,15 @@ That's unusual.
 
 More importantly, Firefly letting you buy the parts and change the personality of the light yourself is exactly the kind of enthusiast-friendly design I want to see.
 
-## The Beam: FFL5009D 5000K
+## The Beam: FFL5009R 5000K
 
-The FFL5009D 5000K was a deliberate choice.
+The FFL5009R 5000K was a deliberate choice.
 
 My Z1 Artemis uses the FFL5009R 3500K Rosy, and that emitter is almost offensively pretty. It's warm, rosy, high CRI, and makes everything look good. It's exactly the kind of emitter that makes flashlight people shine lights at walls and then nod approvingly at them.
 
 The X1S is doing something different.
 
-The FFL5009D 5000K is a neutral-white, high-CRI emitter in a light that I intend to actually use as a field light. I wanted good color rendering and a clean tint, but I didn't necessarily want the heavily rosy character of the Z1.
+The FFL5009R 5000K is a neutral-white, high-CRI emitter in a light that I intend to actually use as a field light. I wanted good color rendering and a clean tint, but I didn't necessarily want the heavily rosy character of the Z1.
 
 And that's what I got.
 

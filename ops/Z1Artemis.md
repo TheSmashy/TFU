@@ -165,6 +165,6 @@ And for someone who makes his own lights because commercial lights usually aren'
 That's saying something.
 
 
-W. Mode AKA The Smashy  
+W. AKA The Smashy  
 Owner of TFU Lights  
 27-09-2026  

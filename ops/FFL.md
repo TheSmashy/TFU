@@ -126,6 +126,26 @@ Clear lens installed, FFL707A does not need frosted lens.
 
 ---
 
+### X4Q Comet  
+
+| Field             | Configuration                           |
+| ----------------- | --------------------------------------- |
+| **Serial Number** | `SN4Q25928`                             |
+| **Status**        | **Owned**                               |
+| **Body**          | Black HAIII                             |
+| **Emitter**       | FFL351A 4200K Rosy White                |
+| **Cell**          | 21700                                   |
+| **Primary Role**  | Enthusiast quad/general-purpose light   |
+| **UI**            | Andúril 2                               |
+| **Tail**          | Magnetic                                |
+
+**Why it exists:**
+A compact 21700 enthusiast light centered around quad FFL351A 4200K Rosy White emitters. More reach and authority than the Z1 without simply duplicating another X4 Stellar.
+
+Flat TIR installed, very throwy for a quad, has a nice rosy pop.  
+
+---
+
 ### X1S Pharos RE — Rosy Brah / BIGGER Z1
 
 | Field                | Planned Configuration                |

@@ -17,7 +17,7 @@ Cleaning out some customized Convoy builds. All tested and working; condition/is
 
 **Bundles:** $5 off each additional light. For example, two $25 lights for $45.
 
-**Timestamp:** [View Timestamp](https://imgur.com/5GysBUr)  
+**Timestamp:** [View Timestamp](https://imgur.com/9NMpRvQ)  
 **Gallery:** [View Full Gallery](https://imgur.com/a/4EpNj46)
 
 ---
@@ -33,11 +33,11 @@ Cleaning out some customized Convoy builds. All tested and working; condition/is
 - Tail spring bypass
 - Rugged clip
 
-**[View Image](https://imgur.com/pBruPAI)**
+**[View Image](https://imgur.com/AXuSdRN)**
 
 ---
 
-## Custom S2+ 219F 5000K — $15 Each
+## Custom S2+ 219F 5000K — $15 
 
 - Black Convoy S2+
 - 219F 5000K
@@ -47,6 +47,20 @@ Cleaning out some customized Convoy builds. All tested and working; condition/is
 - Tan 18350 tube
 - Black deep-carry clip
 
-**[View Image](https://imgur.com/RMLTD78)**
+**[View Image](https://imgur.com/O75Z6Qf)**
+
+---
+
+## Custom S16 SFT-25R 5000K - $25 
+
+- Black S16
+- SFT-25R 5000K
+- 8A Buck 12-group driver
+- SMO Reflector
+- Mode Group 10: 1–10–35–100%, memory on
+- Black deep-carry clip
+- Tail Spring Bypass
+
+**[View Image](https://imgur.com/YP24KdB)**
 
 ---

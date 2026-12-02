@@ -78,7 +78,7 @@ Cleaning out some customized Convoy builds. All tested and working; condition/is
 
 ---
 
-## Custom Black T6 519A 5000K - $20 
+## Custom Black T6 519A 5000K - $15 
 
 - Black T6
 - 519A 5000K
@@ -94,7 +94,7 @@ Cleaning out some customized Convoy builds. All tested and working; condition/is
 ## Custom Black T6 Triple 519A 4500K - $60 
 
 - Black T6
-- 519A 4500K
+- 3x 519A 4500K
 - 5A Buck 12-group driver
 - Carclo 10511
 - Mode Group 1: 1–10-35–100%, memory on

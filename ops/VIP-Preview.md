@@ -64,3 +64,43 @@ Cleaning out some customized Convoy builds. All tested and working; condition/is
 **[View Image](https://imgur.com/YP24KdB)**
 
 ---
+
+## Custom Camo T6 519A 5000K - $20 
+
+- Camo T6
+- 519A 5000K
+- 5A Buck 12-group driver
+- SMO Reflector
+- Mode Group 5: 1–10–100%, memory on
+- Black deep-carry clip
+
+**[View Image](https://imgur.com/I7jZYcU)**
+
+---
+
+## Custom Black T6 519A 5000K - $20 
+
+- Black T6
+- 519A 5000K
+- 5A Buck 12-group driver
+- SMO Reflector
+- Mode Group 5: 1–10–100%, memory on
+- Black deep-carry clip
+
+**[View Image](https://imgur.com/H3x5uYU)**
+
+---
+
+## Custom Black T6 Triple 519A 4500K - $60 
+
+- Black T6
+- 519A 4500K
+- 5A Buck 12-group driver
+- Carclo 10511
+- Mode Group 1: 1–10-35–100%, memory on
+- Black deep-carry clip
+
+**[View Image](https://imgur.com/Xpqw5yi)**
+
+---
+

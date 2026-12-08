@@ -57,11 +57,12 @@ No hidden strobes. No gimmicks. No overdriven turbo.
 
 ## Power System
 
-- **Included Cell:** Vapcell F15 14500  
-- **Discharge Capability:** Fully compatible with 1.5A regulation  
-- **Runtime:** Optimized for multi-hour practical use  
+- **Included Cell:** Vapcell 14500 with integrated USB-C charging
+- **Charging:** Direct USB-C charging at the cell
+- **Discharge Capability:** Compatible with 1.5A regulation
+- **Runtime:** Optimized for multi-hour practical use
 
-The Vapcell F15 provides a stable voltage curve appropriate for regulated output in a compact form factor. Cell inclusion ensures consistency and predictable performance.
+The included Vapcell USB-C rechargeable 14500 eliminates the requirement for a dedicated external battery charger, making the E0 a self-contained precision EDC package.  
 
 ---
 
@@ -101,5 +102,8 @@ It is the most precise.
 
 ## Version
 
-**Hardware Specification v1.0**  
-Updated: 02-16-2026
+**Hardware Specification v1.1**  
+Updated: 12-08-2026
+
+- Updated included cell to USB-C rechargeable Vapcell 14500.  
+- Optical system, driver, and mode configuration unchanged.  

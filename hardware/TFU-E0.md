@@ -57,7 +57,10 @@ No hidden strobes. No gimmicks. No overdriven turbo.
 
 ## Power System
 
-- **Included Cell:** Vapcell 14500 with integrated USB-C charging
+- **Included Cell:** Vapcell P1409-C 14500
+- **Nominal Capacity:** 950 mAh
+- **Charging:** Integrated USB-C port
+- **External Charger:** Not required
 - **Charging:** Direct USB-C charging at the cell
 - **Discharge Capability:** Compatible with 1.5A regulation
 - **Runtime:** Optimized for multi-hour practical use
